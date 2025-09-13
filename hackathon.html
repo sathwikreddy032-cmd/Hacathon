@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CodeLearn - Educational Coding Platform</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2>CodeLearn</h2>
+      <nav>
+        <ul>
+          <li><a href="#">Tutorials</a></li>
+          <li><a href="#">Exercises</a></li>
+          <li><a href="#">Code Playground</a></li>
+          <li><a href="#">Progress</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Main content -->
+    <main class="main-content">
+      <header>
+        <h1>Welcome to CodeLearn</h1>
+        <p>Practice coding with real-time feedback and debugging suggestions.</p>
+      </header>
+
+      <!-- Code editor section -->
+      <section class="editor-section">
+        <div class="editor-header">
+          <h2>Code Editor</h2>
+          <button id="run-code">Run Code</button>
+        </div>
+        <textarea id="code-editor" placeholder="Write your code here..."></textarea>
+      </section>
+
+      <!-- Output and feedback -->
+      <section class="output-section">
+        <div class="output-panel">
+          <h3>Output</h3>
+          <pre id="output">Your program output will appear here.</pre>
+        </div>
+        <div class="error-panel">
+          <h3>Errors & Debug Suggestions</h3>
+          <ul id="error-list">
+            <li>No syntax errors detected.</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
